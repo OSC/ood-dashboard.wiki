@@ -68,11 +68,11 @@ Any running jobs won't be affected.
 
 By enabling the MOTD feature and using the motd file with the contents above, it would change the default dashboard install from:
 
-[!](images/motd_notset.png)
+[[images/motd_notset.png]]
 
 To:
 
-[!](images/motd_set.png)
+[[images/motd_set.png]]
 
 
 ### Other ideas?
