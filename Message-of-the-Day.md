@@ -66,6 +66,15 @@ Any running jobs won't be affected.
 * the first welcome message is ignored by the parser since it does not follow the formatting rules
 * the second and third messages follow the formatting rules and are parsed
 
+By enabling the MOTD feature and using the motd file with the contents above, it would change the default dashboard install from:
+
+[!](images/motd_notset.png)
+
+To:
+
+[!](images/motd_set.png)
+
+
 ### Other ideas?
 
 We aren't thrilled with this solution, and welcome to other suggestions. We've also considered (but haven't committed to):
