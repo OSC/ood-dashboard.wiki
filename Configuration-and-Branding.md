@@ -1,6 +1,10 @@
-Configuration and branding is done by adding a custom .env.local file to modify
-environment variables and adding a custom config/initializers/ood.rb initializer
-for anything customization requires ruby code.
+Configuration and branding is done by adding a custom `.env.local` file to modify
+environment variables and adding a custom `config/initializers/ood.rb` initializer
+for anything customization requires ruby code. For this reason `.env.local` and `config/initializers/ood.rb` have been added to the `.gitignore` file so they can easily vary between dashboard deployments.
+
+### .env.local
+
+Set these environment variables in the .env.local file:
 
 * `OOD_PORTAL="ondemand"` - the lowercase portal name that matches the name of the installation directory and the data directory created in the user's home directory; this should also be set in the path for `OOD_DATAROOT` in the `.env.production` file
 * `OOD_DASHBOARD_DOCS_URL` - URL to access OnDemand documentation for users
@@ -22,3 +26,7 @@ BOOTSTRAP_NAVBAR_INVERSE_LINK_COLOR='rgb(255,255,255)'
 ```
 
 * When changing these, you will need to clear assets, even in development by running `bin/rake assets:clobber` or `RAILS_ENV=production bin/rake assets:clobber`, as these are set in a SSCSS file that is also an erb file, and Sprockets will not recognize when the dotenv files are modified.
+
+### config/initializers/ood.rb
+
+* Documentation on this coming soon. See `config/initializers/ood.rb.osc` and `config/initializers/ood.rb.awesim` for examples.
