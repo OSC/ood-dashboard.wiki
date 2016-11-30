@@ -70,7 +70,7 @@ By enabling the MOTD feature and using the motd file with the contents above, it
 
 [[images/motd_notset.png]]
 
-To:
+to:
 
 [[images/motd_set.png]]
 
