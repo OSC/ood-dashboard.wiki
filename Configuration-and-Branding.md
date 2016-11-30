@@ -25,7 +25,22 @@ BOOTSTRAP_NAVBAR_INVERSE_BG='rgb(200,16,46)'
 BOOTSTRAP_NAVBAR_INVERSE_LINK_COLOR='rgb(255,255,255)'
 ```
 
-* When changing these, you will need to clear assets, even in development by running `bin/rake assets:clobber` or `RAILS_ENV=production bin/rake assets:clobber`, as these are set in a SSCSS file that is also an erb file, and Sprockets will not recognize when the dotenv files are modified.
+* When changing these, you will need to rebuild the assets manually, even in development. These are set in a SCSS file that is also an erb file, and Sprockets will not recognize when the dotenv files are modified.
+  * In production mode, rebuild assets by running these commands:
+    ```
+    scl enable git19 rh-ruby22 nodejs010 -- bin/rake assets:clobber RAILS_ENV=production
+    scl enable git19 rh-ruby22 nodejs010 -- bin/rake assets:precompile RAILS_ENV=production
+    touch tmp/restart.txt
+    ```
+
+  * In development mode (i.e. in a sandbox app under ~/ondemand/dev) run this command: 
+    ```
+    scl enable git19 rh-ruby22 nodejs010 -- bin/rake assets:clobber
+    ```
+
+
+
+by running `bin/rake assets:clobber` or `RAILS_ENV=production bin/rake assets:clobber`, as these are set in a SCSS file that is also an erb file, and Sprockets will not recognize when the dotenv files are modified.
 
 ### config/initializers/ood.rb
 
