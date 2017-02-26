@@ -12,7 +12,8 @@ OnDemand will be unavailable during this period. For details, please visit
 
 the user would see this message at the top of the dashboard:
 
-** INSERT IMAGE HERE
+[[images/announcement.png]]
+
 
 
 
