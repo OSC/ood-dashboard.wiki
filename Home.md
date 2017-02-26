@@ -1,4 +1,4 @@
 * [[Configuration and Branding]]
 * [[Message of the Day]]
-* [[Site wide Announcement]]
+* [[Site Wide Announcement]]
 * [[App Sharing]] - **currently in development**
