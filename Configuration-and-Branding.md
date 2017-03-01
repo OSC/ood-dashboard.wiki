@@ -11,7 +11,6 @@ Set these environment variables in the .env.local file:
 * `OOD_DASHBOARD_DEV_DOCS_URL` - URL to access OnDemand Developer documentation for app developers
 * `OOD_DASHBOARD_PASSWD_URL` - URL to access page to change your HPC password
 * `OOD_DASHBOARD_SUPPORT_URL` - URL for users to get HPC support
-* `OOD_DASHBOARD_LOGOUT_URL` - [temporary till Apache can handle logout](https://github.com/OSC/ood-dashboard/issues/34) specify the logout URL; its a sprintf string, so if `%{login}` is provided, this will be substituted with the original login domain
 * `MOTD_PATH="/etc/motd"` - optional: the message of the day, if you have one (see below)
 
 To brand the site, you can change the title, colors, and logo of the dashboard app:
