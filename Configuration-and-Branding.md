@@ -18,11 +18,10 @@ To brand the site, you can change the title, colors, and logo of the dashboard a
 * `OOD_DASHBOARD_TITLE="OSC OnDemand <sup>beta</sub>"` - set the title of the dashboard; this can include HTML tags, such as superscript text "beta" or "1.0"
 * `OOD_DASHBOARD_HEADER_IMG_LOGO=/public/logo.png"` - use a logo instead of text for the nav bar title
 * Bootstrap variables are overridden using OodAppkit (https://github.com/OSC/ood_appkit#override-bootstrap-variables) so the nav bar colors can be modified to match the brand of the site. This is an example of changing the nav bar color to OH-TECH colors:
-
-    ```
-BOOTSTRAP_NAVBAR_INVERSE_BG='rgb(200,16,46)'
-BOOTSTRAP_NAVBAR_INVERSE_LINK_COLOR='rgb(255,255,255)'
-```
+   ```
+   BOOTSTRAP_NAVBAR_INVERSE_BG='rgb(200,16,46)'
+   BOOTSTRAP_NAVBAR_INVERSE_LINK_COLOR='rgb(255,255,255)'
+   ```
 
 * When changing these, you will need to rebuild the assets manually, even in development. These are set in a SCSS file that is also an erb file, and Sprockets will not recognize when the dotenv files are modified.
   * In production mode, rebuild assets by running these commands:
