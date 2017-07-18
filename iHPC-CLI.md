@@ -1,4 +1,4 @@
-**This feature is buggy and not ready for production use.**
+**This feature is incomplete and not ready for production use.**
 
 You can launch an iHPC session by the command line using the provided rake
 task:
