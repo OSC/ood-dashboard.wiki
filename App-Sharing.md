@@ -1,4 +1,4 @@
-**This is a feature currently in development. The documentation below is for developers working on this feature.**
+**This feature is currently removed and not supported. The directions below are kept for historical purposes.**
 
 App sharing features creating a new app from a prebuilt app. In order to provide this feature, we need to prebuild an app in a subdirectory of the dashboard so this can be copied to the user's home directory.
 
